@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bto-token-compression"
+version = "0.2.0"
+description = "Standalone reproduction of Biview Token Optimization (BTO) token compression."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "Pillow>=10.0",
+  "torch>=2.1",
+]
+
+[project.optional-dependencies]
+qwen2vl = [
+  "transformers==4.45.0",
+  "qwen-vl-utils>=0.0.8",
+  "accelerate>=0.34",
+  "safetensors>=0.4",
+]
+
+[project.scripts]
+bto-compress = "bto.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bto*"]
+
