@@ -60,7 +60,7 @@ MindExplore+/
 ## 🛠️ Installation
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/trantor2nd/MindExplore.git
 cd MindExplore+
 
 conda create -n mindexplore-plus python=3.10 -y
